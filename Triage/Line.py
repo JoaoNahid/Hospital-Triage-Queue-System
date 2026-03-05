@@ -10,3 +10,9 @@ class Line:
 
     def inserir(self):
         return None
+
+    def imprimirListaEspera(self):
+        return None
+
+    def atenderPaciente(self):
+        return None
